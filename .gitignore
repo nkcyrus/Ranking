@@ -1,0 +1,5 @@
+*.exe
+*.zip
+*.o
+run_log.txt
+.vscode/

@@ -1,13 +1,13 @@
 # ============================================================
 # Script PowerShell - Lancement des expériences PageRank
 # ============================================================
-# Usage : .\run_experiments.ps1
+# Usage (depuis la racine du dépôt) : .\scripts\run_experiments.ps1
 # Adapter les chemins $ExePath et $MatricesDir selon votre config
 # ============================================================
 
 # --- CONFIGURATION ---
-$ExePath    = ".\main.exe"          # Chemin vers l'exécutable
-$MatricesDir = "."                       # Dossier contenant les .mtx
+$ExePath    = ".\pagerank.exe"          # Chemin vers l'exécutable
+$MatricesDir = ".\data"                       # Dossier contenant les .mtx
 $Matrix1    = "Harvard500.mtx"
 $Matrix2    = "web-Google.mtx"
 $Matrix3    = "uk-2002.mtx"

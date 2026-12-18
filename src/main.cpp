@@ -12,9 +12,9 @@
 
 #include "matrice.cpp"
 #include "ranking.cpp"
-#include "test0.cpp"
-#include "test.cpp"
-#include "test2.cpp"
+#include "pagerank_classique.cpp"
+#include "encadrement_separe.cpp"
+#include "encadrement_entrelace.cpp"
 #include "writeResults.cpp"
 
 
